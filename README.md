@@ -6,7 +6,7 @@ Segunda versión del proyecto web **CICLÓN**, una marca **ficticia** de gran tu
 
 - **Diseño de referencia (Figma, PEC 3):** https://www.figma.com/design/avva5ykfP4RSgHWoudrkx9/PEC-03?node-id=1-4
 - **Repositorio:** https://github.com/lucasmarcru/Ciclon-web.git
-- **Web publicada (opcional, GitHub Pages):** _( enlace cunado lo publiques)_
+- **Web publicada (opcional, GitHub Pages):** _( enlace cunado lo publique)_
 
 ---
 
@@ -125,10 +125,9 @@ La web va bastante más allá del mínimo de "una interacción sencilla":
 
 ### 6.2 Prompts principales
 
-1. **Revisión del diseño** — _"Entra en Figma y genérame un prompt para que la IA me haga esa web. Antes de crear el prompt quiero que revises si toda la web está en orden, si faltan imágenes o se repiten, si todo el texto guarda un sentido y es coherente. En caso de que falle alguna cosa, quiero que la modifiques…"_
-2. **Corrección de imágenes** — _"Algunas imágenes se parecen mucho a coches de la actualidad y no encajan: en Ciclón 3 la segunda imagen es otro coche distinto; en Ciclón 2 la primera y la cuarta no son el mismo coche; sustituye la del configurador; en la Home el coche es literalmente un Porsche Taycan…"_
-3. **JavaScript** — _"Hay que añadirle JavaScript. Quiero efectos modernos, con scrolling, etc., y recuerda que también tiene que ser responsive."_
-5. **Transición** — _"No me gusta que cada vez que cambie de página salga como la pantalla de carga. ¿Puedes hacer alguna transición mucho más moderna y diferente?"_
+1. **Corrección de imágenes** — _"Algunas imágenes se parecen mucho a coches de la actualidad y no encajan: en Ciclón 3 la segunda imagen es otro coche distinto; en Ciclón 2 la primera y la cuarta no son el mismo coche; sustituye la del configurador; en la Home el coche es literalmente un Porsche Taycan…"_
+2. **JavaScript** — _"Añade JavaScript con efectos modernos, scrolling, etc., y recuerda que también tiene que ser responsive."_
+3. **Transición** — _"No me gusta que cada vez que cambie de página salga como la pantalla de carga. ¿Puedes hacer alguna transición mucho más moderna?"_
 
 El prompt técnico completo que se generó y se usó para construir la web está en [`docs/prompt-web-ciclon.md`](docs/prompt-web-ciclon.md).
 
@@ -189,22 +188,21 @@ El procedimiento está en [`skills/responsive-check.md`](skills/responsive-check
 
 ## 7. Comparación con el proyecto manual
 
-> ✏️ **Esta sección la tienes que escribir tú**, porque compara esta versión con tu proyecto manual. Responde brevemente a cada punto:
-
 **¿Qué ha sido más rápido con IA?**
-_…_
+Sinceramente la rápidez del proyecto con IA es incomparable. Con la IA ha sido todo muchísimo más rápido, desde la creación de las cards, footer y más. 
 
 **¿Qué ha sido más difícil de controlar?**
-_…_
+Lo más difícil de controlar diría que ha sido el responsive ya que me ha dado algún que otro fallo, así como la transición a otras páginas desde el menú o incluso la carga de la misma.
 
 **¿Qué partes del código has tenido que corregir?**
-_…_
+Del código he tenido que corregir el responsive como un flex-wrap: wrap en el .footer-bottom y el problema que había con la carga de las páginas.
 
 **¿Qué resultado visual es más fiel al diseño de la PEC 3?**
-_…_
+En general, diría que casi todo respeta el diseño que tenía.
 
 **¿Qué has aprendido al comparar ambos procesos?**
-_…_
+
+He aprendido que la IA puede resultar ser un gran aliado aunque siempre necesita a alguien que la revise por detrás ya que tiende a tener algún que otro pequeño error. Al comparar ambos procesos, lo que más destacaría es la velocidad que tienes con la IA respecto al proyecto a mano. 
 
 ---
 
