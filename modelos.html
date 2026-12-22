@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Modelos — Ciclón 1, 2 y 3 | CICLÓN</title>
+  <meta name="description" content="Compara la gama eléctrica de CICLÓN: Sedán GT, Sportback GT y Cross Turismo.">
+  <meta name="theme-color" content="#111111">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+  <script>
+    /* Evita un parpadeo al llegar desde la transición entre páginas */
+    try { if (sessionStorage.getItem("ciclon-transition") === "1" && !matchMedia("(prefers-reduced-motion: reduce)").matches) document.documentElement.classList.add("is-arriving"); } catch (e) {}
+  </script>
+</head>
+<body data-page="modelos">
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <header class="site-header" data-header>
+    <div class="container site-header__inner">
+      <a class="logo" href="index.html" aria-label="CICLÓN, ir al inicio">CICL<span class="logo__o">O</span>N</a>
+      <nav class="nav" aria-label="Principal">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="index.html">Inicio</a></li>
+          <li><a class="nav__link" href="modelos.html" aria-current="page">Modelos</a></li>
+          <li><a class="nav__link" href="configurador.html">Configurador</a></li>
+          <li><a class="nav__link" href="marca.html">Marca</a></li>
+          <li><a class="nav__link" href="contacto.html">Contacto</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <a class="account-btn" href="contacto.html" aria-label="Área de cliente"><span class="material-symbols-rounded" aria-hidden="true">person</span></a>
+        <button class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu-movil" data-menu-toggle><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="menu-movil" data-menu aria-hidden="true">
+    <nav aria-label="Menú móvil">
+      <ul class="mobile-menu__list">
+        <li><a class="mobile-menu__link" href="index.html"><span>Inicio</span></a></li>
+        <li><a class="mobile-menu__link" href="modelos.html" aria-current="page"><span>Modelos</span></a></li>
+        <li><a class="mobile-menu__link" href="configurador.html"><span>Configurador</span></a></li>
+        <li><a class="mobile-menu__link" href="marca.html"><span>Marca</span></a></li>
+        <li><a class="mobile-menu__link" href="contacto.html"><span>Contacto</span></a></li>
+      </ul>
+    </nav>
+    <div class="mobile-menu__foot">
+      <a href="mailto:contacto@ciclon-auto.com">contacto@ciclon-auto.com</a>
+      <span>+34 900 800 240</span>
+    </div>
+  </div>
+
+  <!-- Filtro SVG para la distorsión líquida de las imágenes (lo anima js/modules/fx.js) -->
+  <svg class="fx-defs" aria-hidden="true" focusable="false" width="0" height="0">
+    <filter id="ciclon-liquid" x="-10%" y="-10%" width="120%" height="120%">
+      <feTurbulence id="ciclon-liquid-turb" type="fractalNoise" baseFrequency="0.012 0.026" numOctaves="2" seed="7" result="noise"/>
+      <feDisplacementMap id="ciclon-liquid-map" in="SourceGraphic" in2="noise" scale="0" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+  </svg>
+
+  <main id="contenido">
+    <section class="page-hero text-center" aria-labelledby="titulo-modelos">
+      <div class="container">
+        <p class="eyebrow">Gama eléctrica pura</p>
+        <h1 class="h-display" id="titulo-modelos" data-reveal="text">Nuestros modelos</h1>
+        <p class="lead" data-reveal="fade">Elige el que va contigo.</p>
+      </div>
+    </section>
+
+    <section class="section--tight" aria-label="Gama de modelos" style="padding-top:0">
+      <div class="container">
+        <div class="model-grid" data-reveal-group>
+          <article class="model-card" data-tilt data-cursor="view" data-reveal="fade">
+            <div class="model-card__media" data-liquid data-skew>
+              <img src="img/modelos-ciclon-1.jpg" alt="Ciclón 1 plateado frente a una villa mediterránea" loading="lazy">
+              <span class="model-card__tag">Sedán GT</span>
+            </div>
+            <div class="model-card__body">
+              <h2 class="h-card">Ciclón 1</h2>
+              <p>Gran turismo eléctrico de líneas fluidas y dinamismo sereno para largas distancias.</p>
+              <div class="model-card__specs">
+                <div><strong>720<small>km</small></strong><span>Autonomía</span></div>
+                <div><strong>2,8<small>s</small></strong><span>0-100 km/h</span></div>
+                <div><strong>480<small>CV</small></strong><span>Potencia</span></div>
+              </div>
+              <a class="btn" href="ciclon-1.html">Ver detalles<span class="visually-hidden"> del Ciclón 1</span></a>
+            </div>
+            <span class="model-card__glare" aria-hidden="true"></span>
+          </article>
+          <article class="model-card" data-tilt data-cursor="view" data-reveal="fade">
+            <div class="model-card__media" data-liquid data-skew>
+              <img src="img/modelos-ciclon-2.jpg" alt="Ciclón 2 gris grafito de perfil en una curva de montaña" loading="lazy">
+              <span class="model-card__tag">Sportback GT</span>
+            </div>
+            <div class="model-card__body">
+              <h2 class="h-card">Ciclón 2</h2>
+              <p>Rendimiento deportivo y agilidad para el día a día con una respuesta inmediata.</p>
+              <div class="model-card__specs">
+                <div><strong>650<small>km</small></strong><span>Autonomía</span></div>
+                <div><strong>2,3<small>s</small></strong><span>0-100 km/h</span></div>
+                <div><strong>620<small>CV</small></strong><span>Potencia</span></div>
+              </div>
+              <a class="btn" href="ciclon-2.html">Ver detalles<span class="visually-hidden"> del Ciclón 2</span></a>
+            </div>
+            <span class="model-card__glare" aria-hidden="true"></span>
+          </article>
+          <article class="model-card" data-tilt data-cursor="view" data-reveal="fade">
+            <div class="model-card__media" data-liquid data-skew>
+              <img src="img/modelos-ciclon-3.jpg" alt="Ciclón 3 en una terraza frente a la costa" loading="lazy">
+              <span class="model-card__tag">Cross Turismo</span>
+            </div>
+            <div class="model-card__body">
+              <h2 class="h-card">Ciclón 3</h2>
+              <p>Silueta contemporánea enfocada a la máxima habitabilidad y versatilidad exterior.</p>
+              <div class="model-card__specs">
+                <div><strong>610<small>km</small></strong><span>Autonomía</span></div>
+                <div><strong>3,1<small>s</small></strong><span>0-100 km/h</span></div>
+                <div><strong>540<small>CV</small></strong><span>Potencia</span></div>
+              </div>
+              <a class="btn" href="ciclon-3.html">Ver detalles<span class="visually-hidden"> del Ciclón 3</span></a>
+            </div>
+            <span class="model-card__glare" aria-hidden="true"></span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="comparar" aria-labelledby="titulo-comparar">
+      <div class="container">
+        <div class="section-head text-center" style="margin-bottom:0">
+          <h2 class="h-section h-section--mixed" id="titulo-comparar" data-reveal="text">Encuentra tu modelo</h2>
+          <p class="lead" data-reveal="fade">Selecciona tu prioridad de conducción para comparar las características esenciales.</p>
+        </div>
+        <div class="tabs-wrap">
+          <div class="tabs" role="tablist" aria-label="Prioridad de conducción" data-tabs="#comparativa">
+            <span class="tabs__indicator" aria-hidden="true"></span>
+            <button class="tab" role="tab" type="button" aria-selected="true" aria-controls="comparativa" data-recommend="2">Uso diario</button>
+            <button class="tab" role="tab" type="button" aria-selected="false" aria-controls="comparativa" data-recommend="1" tabindex="-1">Gran viaje</button>
+            <button class="tab" role="tab" type="button" aria-selected="false" aria-controls="comparativa" data-recommend="2" tabindex="-1">Alto rendimiento</button>
+          </div>
+        </div>
+        <div class="compare-grid" id="comparativa" role="tabpanel" aria-label="Comparativa de modelos" data-reveal-group>
+          <article class="compare-card" data-model="1" data-reveal="fade">
+            <div class="compare-card__head">
+              <h3 class="h-card">Ciclón 1</h3>
+              <span class="compare-card__badge" data-default="EQUILIBRADO">EQUILIBRADO</span>
+            </div>
+            <dl>
+              <div><dt>Enfoque primario</dt><dd>Confort aerodinámico y silencio acústico</dd></div>
+              <div><dt>Tracción</dt><dd>Trasera / total disponible</dd></div>
+              <div><dt>Configuración interior</dt><dd>4 plazas ejecutivas</dd></div>
+              <div><dt>Batería y capacidad</dt><dd>100 kWh · maletero dual 530 L</dd></div>
+            </dl>
+            <a class="link-arrow" href="ciclon-1.html">Ver ficha <span class="material-symbols-rounded" aria-hidden="true">arrow_forward</span></a>
+          </article>
+          <article class="compare-card is-recommended" data-model="2" data-reveal="fade">
+            <div class="compare-card__head">
+              <h3 class="h-card">Ciclón 2</h3>
+              <span class="compare-card__badge" data-default="DEPORTIVO">RECOMENDADO</span>
+            </div>
+            <dl>
+              <div><dt>Enfoque primario</dt><dd>Maniobrabilidad urbana y agilidad en curva</dd></div>
+              <div><dt>Tracción</dt><dd>Total inteligente vectorial</dd></div>
+              <div><dt>Configuración interior</dt><dd>5 plazas versátiles</dd></div>
+              <div><dt>Batería y capacidad</dt><dd>93 kWh · maletero modular 490 L</dd></div>
+            </dl>
+            <a class="link-arrow" href="ciclon-2.html">Ver ficha <span class="material-symbols-rounded" aria-hidden="true">arrow_forward</span></a>
+          </article>
+          <article class="compare-card" data-model="3" data-reveal="fade">
+            <div class="compare-card__head">
+              <h3 class="h-card">Ciclón 3</h3>
+              <span class="compare-card__badge" data-default="EXPANSIVO">EXPANSIVO</span>
+            </div>
+            <dl>
+              <div><dt>Enfoque primario</dt><dd>Volumen de habitáculo y mayor altura libre</dd></div>
+              <div><dt>Tracción</dt><dd>Total con suspensión neumática adaptativa</dd></div>
+              <div><dt>Configuración interior</dt><dd>5 plazas con abatimiento integral</dd></div>
+              <div><dt>Batería y capacidad</dt><dd>105 kWh · capacidad extendida 580 L</dd></div>
+            </dl>
+            <a class="link-arrow" href="ciclon-3.html">Ver ficha <span class="material-symbols-rounded" aria-hidden="true">arrow_forward</span></a>
+          </article>
+        </div>
+        <p class="visually-hidden" aria-live="polite" data-tabs-live></p>
+      </div>
+    </section>
+
+    <section class="section booking-band" aria-labelledby="titulo-reserva">
+      <div class="container">
+        <div class="cta-panel cta-panel--row" data-reveal="fade">
+          <div>
+            <p class="eyebrow">Experiencia de conducción</p>
+            <h2 class="h-section h-section--mixed" id="titulo-reserva">Reserva tu prueba de conducción</h2>
+            <p style="margin-top:14px">Experimenta la aceleración directa y la serenidad acústica de CICLÓN en carretera abierta.</p>
+          </div>
+          <a class="btn btn--light" href="contacto.html#formulario" data-magnetic>Reservar</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="logo" href="index.html" aria-label="CICLÓN, ir al inicio">CICL<span class="logo__o">O</span>N</a>
+          <p>Ingeniería de vanguardia y arquitectura minimalista para la nueva era de movilidad eléctrica pura.</p>
+        </div>
+        <div class="footer-col">
+          <h2>Plataforma</h2>
+          <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="modelos.html">Modelos</a></li>
+            <li><a href="configurador.html">Configurador</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h2>Compañía</h2>
+          <ul>
+            <li><a href="marca.html">Marca &amp; Filosofía</a></li>
+            <li><a href="contacto.html">Contacto &amp; Centros</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h2>Contacto</h2>
+          <ul>
+            <li><a href="mailto:contacto@ciclon-auto.com">contacto@ciclon-auto.com</a></li>
+            <li><a href="mailto:prensa@ciclon-auto.com">prensa@ciclon-auto.com</a></li>
+          </ul>
+          <div class="socials">
+            <a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram (abre en otra pestaña)"><span class="material-symbols-rounded" aria-hidden="true">photo_camera</span></a>
+            <a href="https://www.youtube.com/" target="_blank" rel="noopener" aria-label="YouTube (abre en otra pestaña)"><span class="material-symbols-rounded" aria-hidden="true">play_circle</span></a>
+            <a href="https://www.linkedin.com/" target="_blank" rel="noopener" aria-label="LinkedIn (abre en otra pestaña)"><span class="material-symbols-rounded" aria-hidden="true">public</span></a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 CICLÓN. Todos los derechos reservados.</span>
+        <span class="footer-bottom__tag">Proyecto académico, marca ficticia</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Librerías (copias locales: la web funciona sin conexión y abriendo el archivo con doble clic) -->
+  <script src="js/vendor/gsap.min.js" defer></script>
+  <script src="js/vendor/ScrollTrigger.min.js" defer></script>
+  <script src="js/vendor/SplitText.min.js" defer></script>
+  <script src="js/vendor/lenis.min.js" defer></script>
+  <script src="js/modules/core.js" defer></script>
+  <script src="js/modules/smooth-scroll.js" defer></script>
+  <script src="js/modules/header.js" defer></script>
+  <script src="js/modules/page-transition.js" defer></script>
+  <script src="js/modules/reveal.js" defer></script>
+  <script src="js/modules/counters.js" defer></script>
+  <script src="js/modules/cursor.js" defer></script>
+  <script src="js/modules/fx.js" defer></script>
+  <script src="js/modules/marquee.js" defer></script>
+  <script src="js/modules/scramble.js" defer></script>
+  <script src="js/modules/tabs.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>

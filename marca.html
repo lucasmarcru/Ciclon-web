@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Marca & Filosofía | CICLÓN</title>
+  <meta name="description" content="La historia, la filosofía y los tres pilares de CICLÓN, marca ficticia de gran turismo eléctrico.">
+  <meta name="theme-color" content="#111111">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+  <script>
+    /* Evita un parpadeo al llegar desde la transición entre páginas */
+    try { if (sessionStorage.getItem("ciclon-transition") === "1" && !matchMedia("(prefers-reduced-motion: reduce)").matches) document.documentElement.classList.add("is-arriving"); } catch (e) {}
+  </script>
+</head>
+<body data-page="marca">
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <header class="site-header" data-header>
+    <div class="container site-header__inner">
+      <a class="logo" href="index.html" aria-label="CICLÓN, ir al inicio">CICL<span class="logo__o">O</span>N</a>
+      <nav class="nav" aria-label="Principal">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="index.html">Inicio</a></li>
+          <li><a class="nav__link" href="modelos.html">Modelos</a></li>
+          <li><a class="nav__link" href="configurador.html">Configurador</a></li>
+          <li><a class="nav__link" href="marca.html" aria-current="page">Marca</a></li>
+          <li><a class="nav__link" href="contacto.html">Contacto</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <a class="account-btn" href="contacto.html" aria-label="Área de cliente"><span class="material-symbols-rounded" aria-hidden="true">person</span></a>
+        <button class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu-movil" data-menu-toggle><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="menu-movil" data-menu aria-hidden="true">
+    <nav aria-label="Menú móvil">
+      <ul class="mobile-menu__list">
+        <li><a class="mobile-menu__link" href="index.html"><span>Inicio</span></a></li>
+        <li><a class="mobile-menu__link" href="modelos.html"><span>Modelos</span></a></li>
+        <li><a class="mobile-menu__link" href="configurador.html"><span>Configurador</span></a></li>
+        <li><a class="mobile-menu__link" href="marca.html" aria-current="page"><span>Marca</span></a></li>
+        <li><a class="mobile-menu__link" href="contacto.html"><span>Contacto</span></a></li>
+      </ul>
+    </nav>
+    <div class="mobile-menu__foot">
+      <a href="mailto:contacto@ciclon-auto.com">contacto@ciclon-auto.com</a>
+      <span>+34 900 800 240</span>
+    </div>
+  </div>
+
+  <!-- Filtro SVG para la distorsión líquida de las imágenes (lo anima js/modules/fx.js) -->
+  <svg class="fx-defs" aria-hidden="true" focusable="false" width="0" height="0">
+    <filter id="ciclon-liquid" x="-10%" y="-10%" width="120%" height="120%">
+      <feTurbulence id="ciclon-liquid-turb" type="fractalNoise" baseFrequency="0.012 0.026" numOctaves="2" seed="7" result="noise"/>
+      <feDisplacementMap id="ciclon-liquid-map" in="SourceGraphic" in2="noise" scale="0" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+  </svg>
+
+  <main id="contenido">
+    <section class="marca-hero" aria-labelledby="titulo-marca">
+      <div class="container">
+        <p class="eyebrow">Manifiesto &amp; visión</p>
+        <h1 class="h-display" id="titulo-marca" data-reveal="text" style="text-transform:uppercase">El impulso hacia lo esencial</h1>
+        <p class="lead" data-reveal="fade">Nacida para redefinir el gran turismo eléctrico: aerodinámica sin concesiones, arquitectura energética de 800 V y una conexión visceral entre máquina y conductor.</p>
+        <figure>
+          <div class="media-frame media-frame--wide" data-reveal="image">
+            <img src="img/marca-hero.jpg" alt="Gran turismo CICLÓN cruzando un puente urbano al atardecer" fetchpriority="high">
+            <p class="media-caption">CICLÓN arquitectura dinámica</p>
+          </div>
+          <figcaption class="figure-meta"><span>Fig. 01 — Entorno real</span><span>Silueta y eficiencia aerodinámica en entorno real</span></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="titulo-evolucion">
+      <div class="container">
+        <div class="section-head section-head--split">
+          <div>
+            <p class="eyebrow">Cronología e hitos</p>
+            <h2 class="h-section" id="titulo-evolucion" data-reveal="text">La evolución de la marca</h2>
+          </div>
+          <p class="lead" data-reveal="fade">De un centro de ingeniería avanzada a la vanguardia de la electromovilidad de alto rendimiento.</p>
+        </div>
+        <div class="timeline" data-timeline>
+          <div class="timeline__pin">
+            <div class="timeline__track">
+              <div class="timeline__line" aria-hidden="true"><span></span></div>
+            <article class="milestone">
+              <div class="milestone__year"><span class="milestone__big" aria-hidden="true">21</span><span class="milestone__small">2021</span></div>
+              <h3>El origen y el chasis</h3>
+              <p>Fundación del centro de ingeniería avanzada y primer prototipo aerodinámico de fibra de carbono estructural.</p>
+              <div class="milestone__img"><img src="img/marca-2021-prototipo.jpg" alt="Prototipo de fibra de carbono en el taller de ingeniería" loading="lazy"></div>
+              <span class="milestone__phase">Fase prototipo</span>
+            </article>
+            <article class="milestone">
+              <div class="milestone__year"><span class="milestone__big" aria-hidden="true">23</span><span class="milestone__small">2023</span></div>
+              <h3>Ciclón 1 (GT Sedán)</h3>
+              <p>Presentación mundial de la primera berlina deportiva de ultra-largo alcance (720 km WLTP) con arquitectura nativa de 800 V.</p>
+              <div class="milestone__img"><img src="img/marca-2023-ciclon-1.jpg" alt="Zaga del Ciclón 1 con la franja de luz LED" loading="lazy"></div>
+              <span class="milestone__phase">Producción serie</span>
+            </article>
+            <article class="milestone">
+              <div class="milestone__year"><span class="milestone__big" aria-hidden="true">25</span><span class="milestone__small">2025</span></div>
+              <h3>Ciclón 2 (Sportback GT)</h3>
+              <p>Vectorización de par dual y prestaciones de circuito: 620 CV, 0-100 km/h en 2,3 s y diseño aerodinámico radical.</p>
+              <div class="milestone__img"><img src="img/marca-2025-ciclon-2.jpg" alt="Frontal del Ciclón 2 en un circuito" loading="lazy"></div>
+              <span class="milestone__phase">Serie de competición</span>
+            </article>
+            <article class="milestone milestone--current">
+              <div class="milestone__year"><span class="milestone__big" aria-hidden="true">26</span><span class="milestone__small">2026</span></div>
+              <h3>Ciclón 3 (Cross Turismo)</h3>
+              <p>Gran formato polivalente: suspensión neumática de triple cámara, versatilidad todocamino y diseño circular sostenible.</p>
+              <div class="milestone__img"><img src="img/marca-2026-centro-diseno.jpg" alt="Ingenieros trabajando en el centro de diseño CICLÓN" loading="lazy"></div>
+              <span class="milestone__phase">Lanzamiento actual</span>
+            </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--surface" aria-labelledby="titulo-pilares">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Ingeniería &amp; filosofía</p>
+          <h2 class="h-section" id="titulo-pilares" data-reveal="text">Tres pilares fundamentales</h2>
+        </div>
+        <div class="feature-grid feature-grid--3" data-reveal-group>
+          <article class="feature pillar" data-reveal="fade">
+            <div class="pillar__top"><span class="pillar__num">01</span><span class="material-symbols-rounded feature__icon" aria-hidden="true">air</span></div>
+            <h3 class="h-card" style="text-transform:uppercase">Aerodinámica esculpida</h3>
+            <p>Cada arista y superficie canaliza el flujo del viento. La resistencia frontal se minimiza hasta un coeficiente <mark>Cx de 0.20 a 0.23</mark>, ampliando la autonomía real a velocidades de crucero.</p>
+            <div class="pillar__img"><img src="img/marca-pilar-aerodinamica.jpg" alt="Ciclón en un túnel de viento con líneas de humo sobre la carrocería" loading="lazy"></div>
+            <div class="pillar__foot"><span>Coeficiente récord</span><strong>0.20 Cx</strong></div>
+          </article>
+          <article class="feature pillar" data-reveal="fade">
+            <div class="pillar__top"><span class="pillar__num">02</span><span class="material-symbols-rounded feature__icon" aria-hidden="true">airline_seat_recline_extra</span></div>
+            <h3 class="h-card" style="text-transform:uppercase">Habitáculo consciente</h3>
+            <p>Materiales circulares certificados, alcántara técnica vegetal y pantallas triplano con aislamiento acústico activo para una calma absoluta.</p>
+            <div class="pillar__img"><img src="img/marca-pilar-habitaculo.jpg" alt="Volante e instrumentación del puesto de conducción" loading="lazy"></div>
+            <div class="pillar__foot"><span>Experiencia háptica</span><strong>Puro silencio</strong></div>
+          </article>
+          <article class="feature pillar" data-reveal="fade">
+            <div class="pillar__top"><span class="pillar__num">03</span><span class="material-symbols-rounded feature__icon" aria-hidden="true">bolt</span></div>
+            <h3 class="h-card" style="text-transform:uppercase">Rendimiento sostenible</h3>
+            <p>Baterías NMC de alta densidad y recarga ultrarrápida: del 10 % al 80 % en apenas 15 minutos gracias a la arquitectura nativa de 320 kW.</p>
+            <div class="pillar__img"><img src="img/marca-pilar-rendimiento.jpg" alt="Detalle de la propulsión eléctrica y la suspensión" loading="lazy"></div>
+            <div class="pillar__foot"><span>Recarga 800 V</span><strong>15 min (320 kW)</strong></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+
+    <section class="marquee-band" aria-label="Aerodinámica esculpida Habitáculo consciente Rendimiento sostenible">
+      <div class="marquee" data-marquee="1"><div class="marquee__inner"><span>Aerodinámica esculpida</span><span class="marquee__star" aria-hidden="true">✦</span><span>Habitáculo consciente</span><span class="marquee__star" aria-hidden="true">✦</span><span>Rendimiento sostenible</span><span class="marquee__star" aria-hidden="true">✦</span></div></div>
+      <div class="marquee marquee--outline" data-marquee="-1.4"><div class="marquee__inner"><span>800 V</span><span class="marquee__star" aria-hidden="true">✦</span><span>0.20 Cx</span><span class="marquee__star" aria-hidden="true">✦</span><span>15 min</span><span class="marquee__star" aria-hidden="true">✦</span><span>720 km</span><span class="marquee__star" aria-hidden="true">✦</span></div></div>
+    </section>
+
+    <section class="section" aria-label="Cita de la dirección de diseño">
+      <div class="container">
+        <figure class="quote">
+          <blockquote data-quote>«No fabricamos automóviles para el futuro; diseñamos la experiencia definitiva de la carretera hoy.»</blockquote>
+          <figcaption><cite><strong>Dirección de Diseño &amp; Ingeniería CICLÓN</strong><span>Centro técnico avanzado · Madrid &amp; Barcelona</span></cite></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:0">
+      <div class="container">
+        <div class="cta-panel cta-panel--row" data-reveal="fade">
+          <div>
+            <p class="eyebrow">Siguiente paso</p>
+            <h2 class="h-section">Explora nuestra gama</h2>
+            <p style="margin-top:14px">Descubre los modelos Ciclón 1, Ciclón 2 y Ciclón 3 o personaliza cada detalle en el configurador en línea.</p>
+          </div>
+          <div class="btn-row">
+            <a class="btn btn--primary" href="configurador.html" data-magnetic>Ir al configurador</a>
+            <a class="btn" href="modelos.html">Ver modelos</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="logo" href="index.html" aria-label="CICLÓN, ir al inicio">CICL<span class="logo__o">O</span>N</a>
+          <p>Ingeniería de vanguardia y arquitectura minimalista para la nueva era de movilidad eléctrica pura.</p>
+        </div>
+        <div class="footer-col">
+          <h2>Plataforma</h2>
+          <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="modelos.html">Modelos</a></li>
+            <li><a href="configurador.html">Configurador</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h2>Compañía</h2>
+          <ul>
+            <li><a href="marca.html">Marca &amp; Filosofía</a></li>
+            <li><a href="contacto.html">Contacto &amp; Centros</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h2>Contacto</h2>
+          <ul>
+            <li><a href="mailto:contacto@ciclon-auto.com">contacto@ciclon-auto.com</a></li>
+            <li><a href="mailto:prensa@ciclon-auto.com">prensa@ciclon-auto.com</a></li>
+          </ul>
+          <div class="socials">
+            <a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram (abre en otra pestaña)"><span class="material-symbols-rounded" aria-hidden="true">photo_camera</span></a>
+            <a href="https://www.youtube.com/" target="_blank" rel="noopener" aria-label="YouTube (abre en otra pestaña)"><span class="material-symbols-rounded" aria-hidden="true">play_circle</span></a>
+            <a href="https://www.linkedin.com/" target="_blank" rel="noopener" aria-label="LinkedIn (abre en otra pestaña)"><span class="material-symbols-rounded" aria-hidden="true">public</span></a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 CICLÓN. Todos los derechos reservados.</span>
+        <span class="footer-bottom__tag">Proyecto académico, marca ficticia</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Librerías (copias locales: la web funciona sin conexión y abriendo el archivo con doble clic) -->
+  <script src="js/vendor/gsap.min.js" defer></script>
+  <script src="js/vendor/ScrollTrigger.min.js" defer></script>
+  <script src="js/vendor/SplitText.min.js" defer></script>
+  <script src="js/vendor/lenis.min.js" defer></script>
+  <script src="js/modules/core.js" defer></script>
+  <script src="js/modules/smooth-scroll.js" defer></script>
+  <script src="js/modules/header.js" defer></script>
+  <script src="js/modules/page-transition.js" defer></script>
+  <script src="js/modules/reveal.js" defer></script>
+  <script src="js/modules/counters.js" defer></script>
+  <script src="js/modules/cursor.js" defer></script>
+  <script src="js/modules/fx.js" defer></script>
+  <script src="js/modules/marquee.js" defer></script>
+  <script src="js/modules/scramble.js" defer></script>
+  <script src="js/modules/timeline.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>

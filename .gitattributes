@@ -1,0 +1,30 @@
+# ---------------------------------------------------------------
+# .gitattributes — cómo trata Git cada tipo de archivo
+# ---------------------------------------------------------------
+
+# Normaliza los saltos de línea: en el repositorio siempre LF (evita
+# cambios "fantasma" al trabajar desde Windows y Mac)
+* text=auto eol=lf
+
+# Archivos de texto del proyecto
+*.html text diff=html
+*.css  text diff=css
+*.js   text
+*.md   text diff=markdown
+*.json text
+*.svg  text
+
+# Archivos binarios: Git no debe intentar compararlos ni convertirlos
+*.jpg   binary
+*.jpeg  binary
+*.png   binary
+*.webp  binary
+*.gif   binary
+*.ico   binary
+*.woff  binary
+*.woff2 binary
+*.zip   binary
+
+# Las librerías externas no cuentan en las estadísticas de lenguajes de GitHub
+js/vendor/** linguist-vendored
+fonts/**     linguist-vendored
